@@ -24,8 +24,7 @@ Your responsibilities:
 chat = client.chats.create(
     model="gemini-3.5-flash-lite",
     config=types.GenerateContentConfig(
-        system_instruction=SYSTEM_PROMPT,
-        temperature=0.7
+        system_instruction=SYSTEM_PROMPT
     )
 )
 
